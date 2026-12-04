@@ -22,7 +22,7 @@ Mudanças notáveis do projeto. Formato baseado em [Keep a Changelog](https://ke
 
 ### Infra
 - Repositório original preservado como backup em
-  [`linnoff88-dev/VideosDGX`](https://github.com/linnoff88-dev/VideosDGX); este repo (`VideosDGX2`)
+  [`linnoff88-dev/VideosDGX`](https://github.com/linnoff88-dev/arckhe-videosdgx); este repo (`VideosDGX2`)
   começa com histórico limpo.
 
 ---

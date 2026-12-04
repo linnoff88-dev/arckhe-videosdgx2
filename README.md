@@ -7,7 +7,7 @@ Geração de vídeo com **Wan 2.2** rodando localmente no **NVIDIA DGX Spark 202
 interface web própria com fila de jobs.
 
 > Continuação reorganizada do repositório original
-> [`linnoff88-dev/VideosDGX`](https://github.com/linnoff88-dev/VideosDGX) (mantido como backup
+> [`linnoff88-dev/VideosDGX`](https://github.com/linnoff88-dev/arckhe-videosdgx) (mantido como backup
 > histórico). Aqui ficou só o stack ativo: ComfyUI + Wan 2.2. Os pipelines antigos
 > (LTX-2, Wan 2.1, MAGI-1, Waver) e o approach Docker foram removidos.
 
