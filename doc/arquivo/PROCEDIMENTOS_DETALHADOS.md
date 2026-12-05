@@ -1219,7 +1219,7 @@ python generate_all_videos.py
 
 **Prompt usado**:
 ```
-"A cat walking on a beach at sunset, cARCKHÉtic camera movement,
+"A cat walking on a beach at sunset, cinematic camera movement,
  golden hour lighting, 4k quality"
 ```
 

@@ -186,7 +186,7 @@ ls -lh /path/to/ComfyUI/output/
 - [ ] Testar resoluções maiores (1024x576, 1920x1080)
 - [ ] Gerar vídeos mais longos (121+ frames)
 - [ ] Experimentar diferentes schedulers e CFG scales
-- [ ] Testar diferentes prompts (complexos, estilo cARCKHÉtográfico)
+- [ ] Testar diferentes prompts (complexos, estilo cinematográfico)
 
 ### Otimizações
 - [ ] Implementar cache de modelo (evitar reload)
