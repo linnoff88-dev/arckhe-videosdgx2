@@ -1,4 +1,4 @@
-[![arckhe-videosdgx2 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videosdgx2/)
+[![arckhe-videosdgx2 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-videosdgx2/guia/)
 
 # VideosDGX2 — Geração de Vídeo no DGX Spark
 
